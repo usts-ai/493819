@@ -1,0 +1,20 @@
+{
+  "short_name": "MedIA Secure",
+  "name": "MedIA Secure — Santé & IA HDS",
+  "icons": [
+    {
+      "src": "USTS.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "USTS.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a5f5a",
+  "background_color": "#F5F5F5"
+}
